@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02 & 03-Customizing the Sky and Virtual Environment in A-Frame</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene>
+        <a-assets>
+         <!-- <img src="assets2/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_diff_4k.jpg" id="floor">  
+            <img src="assets2/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_nor_gl_4k.png" id="floor-NRM">
+            <img src="assets2/clear-sunny-sky.jpg" id="clear-sunny-sky">
+            <img src="assets2/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_ao_4k.jpg" id="floor-ao">
+            <img src="assets2/concrete_floor_damaged_01_4k.blend/textures/concrete_floor_damaged_01_rough_4k.jpg" id="floor-roughness">
+            <img src="assets2/360-image.jpg" id="360-panorama"> --> 
+            <img src="assets2/floor-1024.jpg" id="floor">
+            <img src="assets2/average-height.png" id="average-height">
+        </a-assets>  
+
+        <!--<a-sky src="#360-panorama"></a-sky>-->
+
+        <a-plane src="#floor" shaders="flat" rotation="-90 0 0" scale="5 5 1"></a-plane>
+
+        <a-cylinder color="red" radius="0.5" height="2" position="-2 1 0"></a-cylinder>
+        <a-box color="green" height="2" depth="4" position="2 1 0"></a-box>
+
+        <a-image src="#average-height" scale="2 2 1" position="0 1 0"></a-image>
+
+        <!--Adult Height (1.6)
+        <a-entity position="0 0 5">
+            <a-camera user-height="1.6" active="false"></a-camera>
+        </a-entity>
+
+        Kid Height (0.9)
+        <a-entity position="0 0 5">
+            <a-camera user-height="1.2" active="true"></a-camera>
+        </a-entity> -->
+
+        <!--Aerial Camera (6.6m)-->
+        <a-entity position="0 5 5">
+            <a-camera active="true"></a-camera>
+        </a-entity>
+
+        <!--Sky
+        <a-sky src="#clear-sunny-sky" 
+               rotation="0 64 0">
+        </a-sky> 
+
+        <a-plane material="color: #FFFFFF;
+                            src: #floor;
+                            repeat: 50 50;
+                            normal-map: #floor-NRM;
+                            normal-texture-repeat: 50 50;
+                            floor-roughness: #floor-roughness;
+                            roughness: 0.6;
+                            ao-map: #floor-ao;
+                            repeat: 50 50;
+                            ao: 0.5"
+                        rotation="-90 0 0"
+                        scale="100 100 1">
+        </a-plane>
+
+        <a-plane
+        material="color: #00AA00; shader: flat"
+                rotation="-90 0 0"
+                scale="10000 10000 1">
+
+        </a-plane>  -->
+    </a-scene>
+</body>
+</html>
